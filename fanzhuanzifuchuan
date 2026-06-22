@@ -1,0 +1,7 @@
+var reverseWords = function(s) {
+    return s
+        .split(/\s+/)       // 按任意空白字符分割，自动处理多个空格
+        .filter(word => word) // 过滤掉空字符串（处理前后空格）
+        .reverse()          // 反转单词数组
+        .join(' ');         // 用单个空格拼接
+};
